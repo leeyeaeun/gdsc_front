@@ -3,6 +3,9 @@
   publish = "public"
   functions = "functions"
   
+[functions.index]
+  included_files = ["course/course_data2.json", "course/indexNsize.json"]
+
 [[redirects]]
   from = "/*"
   to = "/page1.html"

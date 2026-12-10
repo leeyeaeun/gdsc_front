@@ -6,6 +6,11 @@
     "serverless-http": "^3.2.0"
   },
   "devDependencies": {
-    "netlify-cli": "^17.33.4"
+    "netlify-cli": "^27.25.0"
+  },
+  "overrides": {
+    "netlify-cli": {
+      "tar": "^8.1.7"
+    }
   }
 }
